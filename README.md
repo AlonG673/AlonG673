@@ -1,16 +1,15 @@
-## Hi there 👋
+### Hi, I'm Alon Gonen 👋
+Cybersecurity & Information Security student (graduating Jan 2027) focused on **Blue Team operations, SOC analysis, network security, and Python automation**.
 
-<!--
-**AlonG673/AlonG673** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+#### 🛠️ Core Focus & Lab Environment
+- **Networking & Traffic Analysis:** TCP/IP, DNS, DHCP, NAT, Wireshark, Nmap, Cisco Packet Tracer
+- **Operating Systems:** Linux (Kali, Ubuntu Server), Windows Server, VirtualBox Lab Environments
+- **SIEM & Monitoring:** Wazuh SIEM/XDR deployment, log analysis, and alert triage
+- **Automation & Scripting:** Python (API integrations, socket programming, phishing triage scripts), Bash
 
-Here are some ideas to get you started:
+#### 📌 Featured Projects
+- **Wazuh SIEM Lab:** Self-hosted SIEM environment on Ubuntu Server for endpoint log collection and alert monitoring.
+- **AutoTriage-EML:** Python automation tool for phishing email analysis (SPF/DKIM checks and VirusTotal API integration).
+- **Network Recon & Socket Tools:** Custom Python TCP port scanner with banner grabbing and client-server file transfer utilities.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+📫 **Connect with me:** [LinkedIn](https://www.linkedin.com/in/alon-gonen-340450399/) | 📧 Alongonen673@gmail.com
