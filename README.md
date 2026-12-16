@@ -11,4 +11,4 @@ Cybersecurity & Information Security student (graduating Jan 2027) focused on **
 - **Wazuh SIEM Lab:** Self-hosted SIEM environment on Ubuntu Server for endpoint log collection and alert monitoring.
 - **AutoTriage-EML:** Python automation tool for phishing email analysis (SPF/DKIM checks and VirusTotal API integration).
 
-📫 **Connect with me:** [LinkedIn](https://www.linkedin.com/in/alon-gonen-340450399/) | 📧 Alongonen673@gmail.com
+📫 **Connect with me:** [LinkedIn](https://www.linkedin.com/in/alon-gonen-sec/) | 📧 Alongonen673@gmail.com
